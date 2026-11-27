@@ -1,0 +1,43 @@
+{
+  "source": "RIT Studio for Scientific Imaging and Archiving of Cultural Heritage - Acrylic Painting Spectral Database (Primary Pigments list)",
+  "source_url": "https://www.rit.edu/science/studio-scientific-imaging-and-archiving-cultural-heritage#spectral-images-of-the-artist-paintings",
+  "protocol": "Ground-truth family reference = official Primary Pigments mapped to the 27-pigment library naming plus Titanium White ground. Evaluation matches predicted groups (set_prior.groups) at family level: any member matching ground truth counts as 1 TP; Recall denominator is total reference families per painting.",
+  "name_aliases": {
+    "Phthalo Blue": "Phthalo Blue (Green Shade)",
+    "Phthalo Green": "Phthalo Green (Blue Shade)",
+    "Hansa Yellow": "Hansa Yellow Opaque",
+    "Quinacradone Magenta": "Quinacridone Magenta",
+    "Quinacridone Magenta": "Quinacridone Magenta",
+    "Diarylide Yellow": "Diarylide Yellow"
+  },
+  "paintings": {
+    "C_1_1_1": {
+      "official_primary": ["Red Oxide", "Yellow Ochre", "Ultramarine Blue"],
+      "truth": ["Titanium White", "Red Oxide", "Yellow Ochre", "Ultramarine Blue"]
+    },
+    "C_1_1_3": {
+      "official_primary": ["Red Oxide", "Yellow Ochre", "Ultramarine Blue"],
+      "truth": ["Titanium White", "Red Oxide", "Yellow Ochre", "Ultramarine Blue"]
+    },
+    "C_1_2_1": {
+      "official_primary": ["Red Oxide", "Raw Umber", "Yellow Ochre", "Cobalt Blue"],
+      "truth": ["Titanium White", "Red Oxide", "Raw Umber", "Yellow Ochre", "Cobalt Blue"]
+    },
+    "C_1_3_1": {
+      "official_primary": ["Carbon Black", "Red Oxide", "Raw Umber", "Diarylide Yellow", "Ultramarine Blue"],
+      "truth": ["Titanium White", "Carbon Black", "Red Oxide", "Raw Umber", "Diarylide Yellow", "Ultramarine Blue"]
+    },
+    "C_1_6_1": {
+      "official_primary": ["Chromium Oxide Green", "Raw Umber", "Yellow Ochre", "Cobalt Blue", "Pyrrole Red", "Diarylide Yellow", "Ultramarine Blue"],
+      "truth": ["Titanium White", "Chromium Oxide Green", "Raw Umber", "Yellow Ochre", "Cobalt Blue", "Pyrrole Red", "Diarylide Yellow", "Ultramarine Blue"]
+    },
+    "C_2_1_1": {
+      "official_primary": ["Cobalt Blue", "Hansa Yellow", "Ultramarine Blue", "Quinacradone Magenta"],
+      "truth": ["Titanium White", "Cobalt Blue", "Hansa Yellow Opaque", "Ultramarine Blue", "Quinacridone Magenta"]
+    },
+    "C_2_8_1": {
+      "official_primary": ["Carbon Black", "Phthalo Blue", "Phthalo Green", "Pyrrole Red", "Diarylide Yellow", "Hansa Yellow", "Quinacradone Magenta"],
+      "truth": ["Titanium White", "Carbon Black", "Phthalo Blue (Green Shade)", "Phthalo Green (Blue Shade)", "Pyrrole Red", "Diarylide Yellow", "Hansa Yellow Opaque", "Quinacridone Magenta"]
+    }
+  }
+}
