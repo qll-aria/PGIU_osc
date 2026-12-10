@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pgiu"
 version = "0.1.0"
-description = "PGIU: Physics-guided unmixing network with differentiable Kubelka-Munk inversion for pigment mapping in paintings"
+description = "PGIU: Physics-guided iterative unmixing with differentiable Kubelka-Munk inversion for painting pigment analysis"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }

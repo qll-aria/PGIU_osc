@@ -1,10 +1,10 @@
-# PGIU：面向绘画颜料制图的可微 Kubelka–Munk 反演解混网络
+# PGIU：面向绘画颜料分析的可微 Kubelka–Munk 反演物理引导迭代解混方法
 
 [English README](README.md)
 
 本仓库为论文的独立开源实现（RIT 丙烯体系：28 波段 430–700 nm，27 种颜料）：
 
-> **Physics-guided unmixing network with differentiable Kubelka–Munk inversion for pigment mapping in paintings**  
+> **Physics-guided iterative unmixing with differentiable Kubelka–Munk inversion for painting pigment analysis**  
 > （PGIU：Physics-Guided Iterative Unmixing，物理引导的迭代解混）
 
 PGIU 将神经先验编码与确定性物理求解串联在同一丰度场上，形成**一体化解混流程**，由一个可学习的**先验编码网络**（141,723 参数）与三个无参数推理环节组成：

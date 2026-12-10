@@ -4,7 +4,7 @@
 
 Standalone implementation for the paper:
 
-> **Physics-guided unmixing network with differentiable Kubelka–Munk inversion for pigment mapping in paintings**  
+> **Physics-guided iterative unmixing with differentiable Kubelka–Munk inversion for painting pigment analysis**  
 > *(PGIU: Physics-Guided Iterative Unmixing, RIT Golden Acrylic 28-band / 27-pigment configuration)*
 
 PGIU constrains painting hyperspectral unmixing to the physically feasible pigment set in an **integrated unmixing procedure** combining one learnable **prior encoding network** (141,723 parameters) with three parameter-free deterministic stages executed at inference time:
